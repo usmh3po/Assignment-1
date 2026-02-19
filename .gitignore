@@ -1,0 +1,52 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Processed data files
+X_train_processed.csv
+X_test_processed.csv
+y_train.csv
+y_test.csv
+preprocessing_pipeline.pkl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Model files
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Images
+*.png
+
+
+# Documents
+*.pdf
+
+# Notebooks
+*.ipynb
